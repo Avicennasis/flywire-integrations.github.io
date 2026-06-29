@@ -262,7 +262,7 @@ td, th {
 .section-half { padding: 75px 0; }
 .text-center{text-align:center;}
 .text-left{text-align:left;}
-.text-rigth{text-align:right;}
+.text-right{text-align:right;}
 
 .flex { @include flexbox();}
 .inline-flex { @include inline-flex();}
